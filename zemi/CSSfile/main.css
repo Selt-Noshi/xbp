@@ -2342,3 +2342,56 @@ transform: rotate(90deg);
     display: none;
   }
 }
+
+/* 2026-10-18: scoped additions for report 004 and its Field Note only. */
+.fieldwork-2026 .report-toc {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:32px;border-top:1px solid var(--line)}
+.fieldwork-2026 .report-toc a {padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;text-decoration:none}
+.fieldwork-2026 .report-toc a:hover {color:var(--accent)}
+.fieldwork-2026 .evidence-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0}
+.fieldwork-2026 .evidence {padding:18px 20px;margin:16px 0;background:var(--paper);border-left:3px solid #7b8775;border-radius:0 4px 4px 0}
+.fieldwork-2026 .evidence-grid .evidence {margin:0}
+.fieldwork-2026 .evidence-s {border-color:#a27c42}.fieldwork-2026 .evidence-d {border-color:#6e8090}.fieldwork-2026 .evidence-i {border-color:var(--accent)}
+.fieldwork-2026 .evidence-label {display:block;font-size:13px;font-weight:700;letter-spacing:.02em;margin-bottom:9px}
+.fieldwork-2026 .evidence p:last-child {margin:0}
+.fieldwork-2026 .report-page h3 {font-size:20px;line-height:1.6;margin:0 0 12px}
+.fieldwork-2026 .report-page .card {margin:18px 0}
+.fieldwork-2026 .report-page .card-grid .card {margin:0}
+.fieldwork-2026 .report-page .card-grid {margin:24px 0}
+.fieldwork-2026 .report-page .table-scroll {overflow-x:auto;max-width:100%;margin:20px 0;border:1px solid var(--line);border-radius:4px}
+.fieldwork-2026 .report-page .table-scroll table {display:table;min-width:680px;width:100%;margin:0;border:0;border-collapse:collapse;overflow:visible}
+.fieldwork-2026 .report-page .table-scroll th[scope=row] {background:#f2e8d8;color:var(--ink);min-width:135px;font-weight:600}
+.fieldwork-2026 .table-scroll:focus-visible {outline:3px solid var(--accent);outline-offset:4px}
+.fieldwork-2026 #matrix table {min-width:900px;table-layout:fixed}
+.fieldwork-2026 #matrix th:first-child {width:17%}
+.fieldwork-2026 .report-page .trade-flow {list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin:24px 0;padding:0}
+.fieldwork-2026 .trade-flow li {position:relative;padding:18px 12px;background:#f2e8d8;border:1px solid var(--line);border-radius:4px;margin:0;font-size:15px}
+.fieldwork-2026 .trade-flow li:not(:last-child)::after {content:'→';position:absolute;right:-19px;top:35%;color:var(--accent)}
+.fieldwork-2026 .trade-flow strong {display:block;font-size:16px;line-height:1.6;margin-bottom:10px}
+.fieldwork-2026 .trade-flow span {font-size:13px;line-height:1.7;display:block;color:var(--muted)}
+.fieldwork-2026 .archive-entry {display:grid;gap:12px;padding:28px;margin-bottom:28px;background:#f2e8d8;border-left:3px solid var(--accent);text-decoration:none}
+.fieldwork-2026 .archive-entry span {font-size:11px;letter-spacing:.15em;color:var(--accent)}
+.fieldwork-2026 .archive-entry strong {font-size:24px;font-weight:500}.fieldwork-2026 .archive-entry small {font-size:14px;color:var(--muted)}
+.fieldwork-2026 .report-page details {border-top:1px solid var(--line);padding-top:18px;margin-top:24px}
+.fieldwork-2026 summary {cursor:pointer;font-size:16px;font-weight:600;margin-bottom:20px}
+.fieldwork-2026 .report-section {scroll-margin-top:20px}
+.fieldwork-2026 .report-page .photo-grid img {object-fit:contain;background:#f2e8d8}
+.fieldwork-2026 .report-page .source-note {overflow-wrap:anywhere}
+@media(max-width:760px) {
+ .fieldwork-2026 .report-toc,.fieldwork-2026 .evidence-grid {grid-template-columns:1fr}
+ .fieldwork-2026 .report-page .trade-flow {grid-template-columns:1fr;gap:24px}
+ .fieldwork-2026 .trade-flow li:not(:last-child)::after {content:'↓';right:50%;top:auto;bottom:-25px}
+ .fieldwork-2026 .trade-flow strong {margin-bottom:4px}
+ .fieldwork-2026 .report-page .report-section h2 {font-size:24px;line-height:1.5}
+ .fieldwork-2026 .report-page .evidence {padding:16px}
+ .fieldwork-2026 .archive-entry {padding:20px}
+ .fieldwork-2026 .archive-entry strong {font-size:20px}
+}
+@media(prefers-reduced-motion:reduce) {html:has(.fieldwork-2026){scroll-behavior:auto}}
+@media print {
+ .fieldwork-2026 .report-toc {display:none}
+ .fieldwork-2026 .report-page .table-scroll {overflow:visible}
+ .fieldwork-2026 .report-page .table-scroll table {min-width:0;font-size:9pt}
+ .fieldwork-2026 .report-page .table-scroll :is(td,th) {font-size:9pt;padding:5px;min-width:0}
+ .fieldwork-2026 .evidence,.fieldwork-2026 figure {break-inside:avoid}
+ .fieldwork-2026 .report-page .trade-flow {grid-template-columns:1fr}
+}

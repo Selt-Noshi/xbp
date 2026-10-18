@@ -61,3 +61,56 @@
  .portfolio.seminar-archive :is(.seminar-deck,.report-page) { width:100%; padding:0; }
  .portfolio.seminar-archive .slide { border:0; margin:0; box-shadow:none; break-after:page; }
 }
+
+/* Research UI refinement, 2026-10-18 */
+.portfolio.seminar-archive .report-back.floating-return {position:fixed;z-index:80;left:24px;bottom:auto;top:16px;margin:0;display:flex;align-items:center;justify-content:center;min-height:52px;padding:13px 22px;background:var(--ink);color:var(--paper);border:1px solid var(--paper);border-radius:6px;font-size:15px;font-weight:600;line-height:1.5;box-shadow:0 4px 18px #25292324;text-decoration:none}
+.portfolio.seminar-archive .report-back.floating-return:hover {background:var(--accent);text-decoration:none}
+.portfolio.fieldwork-2026 .report-page {padding-bottom:90px}
+.portfolio .research-current {margin:0 0 50px;padding:30px;background:#f1e7d6;border-top:3px solid var(--accent)}
+.portfolio .research-current h2 {font-size:28px;line-height:1.5;font-weight:500;margin:0 0 28px}
+.portfolio .research-status-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.portfolio .research-status-grid span {font-size:11px;letter-spacing:.1em;color:var(--accent)}
+.portfolio .research-status-grid h3 {font-size:20px;font-weight:500;margin:12px 0}
+.portfolio .research-status-grid p {font-size:15px;line-height:1.9;margin:0;color:var(--muted)}
+.portfolio .research-actions {display:flex;flex-wrap:wrap;gap:16px;margin-top:26px}
+.portfolio .research-actions a {background:var(--ink);color:var(--paper);padding:12px 18px;text-decoration:none;font-size:14px;border-radius:3px}
+.portfolio .research-actions a:last-child {background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.portfolio .research-actions a:hover {background:var(--accent);color:var(--paper)}
+.portfolio.fieldwork-2026 .report-page .key-hypotheses {background:var(--white);border:1px solid var(--line)}
+.portfolio.fieldwork-2026 .report-page .hypothesis-intro {font-size:clamp(22px,2.4vw,30px);line-height:1.65;max-width:940px;font-weight:600;margin:24px 0 14px}
+.portfolio.fieldwork-2026 .report-page .hypothesis-status {font-size:13px;color:#79412d;margin-bottom:28px}
+.portfolio.fieldwork-2026 .report-page .key-hypotheses .finding {background:var(--white);border:1px solid var(--line);border-left:5px solid var(--accent);padding:26px;margin:20px 0}
+.portfolio.fieldwork-2026 .report-page .key-hypotheses .finding > strong {font-size:13px;letter-spacing:.05em;color:var(--accent)}
+.portfolio.fieldwork-2026 .report-page .hypothesis-headline {font-size:clamp(21px,2.2vw,27px);font-weight:600;line-height:1.6;border:0;padding:0;margin:12px 0 16px}
+.portfolio.fieldwork-2026 .report-page .research-question-highlight {background:#f2e8d8;border-left:5px solid var(--accent);padding:26px}
+.portfolio.fieldwork-2026 .report-page .research-question-highlight > strong {font-size:22px;line-height:1.6}
+.portfolio.fieldwork-2026 .report-page .key-findings .card {border-top:3px solid var(--accent);background:var(--paper)}
+.portfolio.fieldwork-2026 .jump-hypothesis {display:inline-block;margin-top:8px;color:var(--accent);font-size:15px;font-weight:600}
+.portfolio .photo-block a[data-image-preview] {display:block;cursor:zoom-in;position:relative}
+.portfolio .photo-block a[data-image-preview]::after {content:'拡大 ↗';position:absolute;right:10px;bottom:10px;padding:5px 10px;background:#252923e8;color:#fffdf7;border-radius:3px;font-size:12px;pointer-events:none}
+.portfolio .image-viewer {width:calc(100vw - 32px);max-width:1400px;height:calc(100dvh - 32px);max-height:none;padding:70px 20px 18px;border:1px solid #ffffff44;border-radius:8px;background:#1d211e;color:#fffdf7;overflow:hidden}
+.portfolio .image-viewer::backdrop {background:#101410e8}
+.portfolio .image-viewer .viewer-close {position:absolute;right:16px;top:14px;min-height:44px;padding:10px 18px;border:1px solid #ffffff77;border-radius:4px;background:#fffdf7;color:#252923;font-family:inherit;font-size:15px;font-weight:600;line-height:1.5;cursor:pointer}
+.portfolio .image-viewer .viewer-content {height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+.portfolio .image-viewer .viewer-image {min-height:0;flex:1;width:100%;object-fit:contain}
+.portfolio .image-viewer .viewer-caption {flex:none;max-height:20%;overflow:auto;text-align:center;font-size:14px;line-height:1.6;margin:0;color:#fffdf7}
+html:has(.image-viewer[open]) {overflow:hidden}
+@media(max-width:700px) {
+ .portfolio.seminar-archive .report-back.floating-return {left:16px;bottom:auto;top:max(12px,env(safe-area-inset-top));min-height:50px;padding:12px 18px;font-size:14px}
+ .portfolio .research-current {padding:24px 20px}.portfolio .research-current h2 {font-size:24px}
+ .portfolio .research-status-grid {grid-template-columns:1fr;gap:24px}
+ .portfolio .research-actions {flex-direction:column}
+ .portfolio.fieldwork-2026 .report-page .key-hypotheses .finding {padding:20px 16px}
+ .portfolio .image-viewer {width:calc(100vw - 16px);height:calc(100dvh - 16px);padding:68px 10px 14px}
+}
+@media print {.portfolio.seminar-archive .report-back.floating-return,.portfolio .image-viewer,.portfolio .jump-hypothesis {display:none!important}}
+
+/* Emphasis belongs to the hypothesis heading; keep the section surface quiet. */
+.portfolio.fieldwork-2026 .report-page .key-hypotheses > h2 {display:inline-block;max-width:100%;padding:12px 20px;border:1px solid var(--accent);border-left:5px solid var(--accent);border-radius:4px;background:#f6eee2;color:var(--accent);font-weight:600;line-height:1.5}
+.portfolio.fieldwork-2026 .site-header {padding-top:86px}
+.portfolio.fieldwork-2026 .report-page .report-section {scroll-margin-top:90px}
+@media(max-width:700px) {
+ .portfolio.fieldwork-2026 .report-page .key-hypotheses > h2 {padding:10px 14px;font-size:23px}
+ .portfolio.fieldwork-2026 .site-header {padding-top:80px}
+}
+@media print {.portfolio.fieldwork-2026 .site-header {padding-top:0}}
