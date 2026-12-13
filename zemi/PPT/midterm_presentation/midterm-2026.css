@@ -263,7 +263,7 @@ body{font-family:"Segoe UI","Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-
 .motion .m-scene [data-reveal]{transform:none!important;will-change:opacity}
 .motion .m-scene .m-arrow{transform:none!important}
 .motion .m-scene .m-dot{transform:none!important}
-.motion .m-tl .year{font-family:inherit;font-size:58px;font-weight:600;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
+.motion .m-tl .year{font-family:Georgia,serif;font-size:58px;font-weight:400;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
 .motion .m-scene .m-hero{font-size:76px;line-height:1.12}
 .motion .m-timeline{margin-top:32px;min-height:225px}
 .motion .m-timeline:before{top:79px;background:#c2ad97}
@@ -292,9 +292,9 @@ body{font-family:"Segoe UI","Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-
 /* The same frame geometry applies before play, during play, and on pause.
    Two warm and two white surfaces distinguish the opening capability cards. */
 .motion .tech-opening .m-grid>.m-chip:nth-child(1){background:#ead5c0;border-color:#c6a98c}
-.motion .tech-opening .m-grid>.m-chip:nth-child(2){background:#ead5c0;border-color:#c6a98c}
+.motion .tech-opening .m-grid>.m-chip:nth-child(2){background:#fffdf7;border-color:#c2ad97}
 .motion .tech-opening .m-grid>.m-chip:nth-child(3){background:#fffdf7;border-color:#c2ad97}
-.motion .tech-opening .m-grid>.m-chip:nth-child(4){background:#fffdf7;border-color:#c2ad97}
+.motion .tech-opening .m-grid>.m-chip:nth-child(4){background:#ead5c0;border-color:#c6a98c}
 
 /* The environment completes before a separate, concise case transition. */
 .case-entry-content{margin:auto 0;padding-bottom:26px}
